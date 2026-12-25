@@ -11,7 +11,7 @@ export default function Index () {
     const [resolving, setResolving] = useState(0)
     const [results, setResults] = useState<IAnalyseResults | undefined>(undefined)
 
-    const workerRef = useRef<Worker>()
+    const workerRef = useRef<Worker | undefined>(undefined)
 
     const dataHandler = useCallback((records: IRecord[]) => {
         setResolving(records.length)

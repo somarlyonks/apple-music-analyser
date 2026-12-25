@@ -3,7 +3,7 @@ import {useState, RefObject, useRef, useEffect} from 'react'
 
 export default function useInViewObserver<T extends HTMLElement = HTMLDivElement> (
     options?: IntersectionObserverInit
-): [boolean, RefObject<T>] {
+): [boolean, RefObject<T | null>] {
     const [inView, setInView] = useState(false)
 
     const $observeAnchor = useInterSectionObserver<T>(entry => {
