@@ -1,5 +1,5 @@
 import {Tooltip} from 'react-tooltip'
-import {useCallback} from 'react'
+import {ReactNode, useCallback} from 'react'
 
 import {ISongPlayDayResult, ResultsMapper} from 'src/libs/computation'
 import useInViewObserver from 'src/libs/useInViewObserver'
@@ -22,8 +22,8 @@ export default function ResultsSectionDays ({results}: IProps) {
     const {heatMapDatas, xLabels, yLabels} = collectHeatMapDatas(results)
     const datas = heatMapDatas.map(heatMapData => heatMapData.map(v => v.value))
 
-    const tooltipRenderer = useCallback(({content}: {content: string | null}) => {
-        const index = parseInt(content || '', 10)
+    const tooltipRenderer = useCallback(({content}: {content?: ReactNode}) => {
+        const index = typeof content === 'string' ? parseInt(content, 10) : NaN
         if (isNaN(index)) return null
 
         const heatMapData = heatMapDatas[index / 7 | 0][index % 7]
