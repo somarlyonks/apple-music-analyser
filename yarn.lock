@@ -1704,10 +1704,10 @@ react-is@^16.13.1:
   resolved "https://registry.yarnpkg.com/react-is/-/react-is-16.13.1.tgz#789729a4dc36de2999dc156dd6c1d9c18cea56a4"
   integrity sha512-24e6ynE2H+OKt4kqsOvNd8kBpV65zoxbA4BVsEOB3ARVWQki/DHzaUoC5KuON/BiccDaCCTZBuOcfZs70kR8bQ==
 
-react-tooltip@6.0.15:
-  version "6.0.15"
-  resolved "https://registry.yarnpkg.com/react-tooltip/-/react-tooltip-6.0.15.tgz#6647af05e76319150ae7e599a18db25b725b66ea"
-  integrity sha512-euaQC74FwPapCs/ybYxEjxujw5o1ULDMeHJAyVvVJvmu3U2pYKzZ19NXdH1zUoE3huCBsFFstN5tsRUNMmEVlQ==
+react-tooltip@6.0.16:
+  version "6.0.16"
+  resolved "https://registry.yarnpkg.com/react-tooltip/-/react-tooltip-6.0.16.tgz#f9720d6f98c0879095a6e8537bb29fe40e706079"
+  integrity sha512-GgfuI+wvZthQBt56mdZxzmm/x6pI13MUcaZ3ez1ytvr2sXw8jgwkmJ8x7qbz8SCAHCktjaI5KDGDdmwae6B2Bw==
   dependencies:
     "@floating-ui/dom" "^1.7.6"
     clsx "2.1.1"
